@@ -14,49 +14,21 @@
             padding: 48px 24px 80px;
         }
         .container { max-width: 720px; margin: 0 auto; }
-        h1 {
-            font-size: 2rem;
-            font-weight: 800;
-            color: #ffffff;
-            margin-bottom: 6px;
-        }
-        .subtitle {
-            font-size: 0.9rem;
-            color: #6b7a99;
-            margin-bottom: 48px;
-        }
+        h1 { font-size: 2rem; font-weight: 800; color: #ffffff; margin-bottom: 6px; }
+        .subtitle { font-size: 0.9rem; color: #6b7a99; margin-bottom: 48px; }
         h2 {
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: #ffffff;
-            margin-top: 40px;
-            margin-bottom: 12px;
-            padding-bottom: 6px;
+            font-size: 1.1rem; font-weight: 700; color: #ffffff;
+            margin-top: 40px; margin-bottom: 12px; padding-bottom: 6px;
             border-bottom: 1px solid #1e2a40;
         }
         p { margin-bottom: 14px; }
-        ul {
-            margin: 0 0 14px 20px;
-        }
+        ul { margin: 0 0 14px 20px; }
         ul li { margin-bottom: 6px; }
         a { color: #c9a84c; text-decoration: none; }
         a:hover { text-decoration: underline; }
-        .badge {
-            display: inline-block;
-            background: #1a2235;
-            border: 1px solid #2a3a55;
-            border-radius: 6px;
-            padding: 2px 8px;
-            font-size: 0.8rem;
-            color: #8899bb;
-            margin-bottom: 4px;
-        }
         .highlight {
-            background: #111a2b;
-            border-left: 3px solid #c9a84c;
-            border-radius: 0 8px 8px 0;
-            padding: 14px 18px;
-            margin-bottom: 14px;
+            background: #111a2b; border-left: 3px solid #c9a84c;
+            border-radius: 0 8px 8px 0; padding: 14px 18px; margin-bottom: 14px;
         }
     </style>
 </head>
@@ -64,7 +36,7 @@
 <div class="container">
 
     <h1>Privacy Policy</h1>
-    <p class="subtitle">DailyRivals &nbsp;·&nbsp; Effective November 17, 2026</p>
+    <p class="subtitle">DailyRivals &nbsp;·&nbsp; Effective December 1, 2026</p>
 
     <p>DailyRivals is a private game-tracking app that lets you and your invited friends share and compare daily puzzle results. This policy explains what data we collect, how it is stored, and how it is used.</p>
 
@@ -73,11 +45,13 @@
     <ul>
         <li><strong>Your display name</strong> — entered during first-time setup, stored on your device, and shared with members of groups you join.</li>
         <li><strong>Game results</strong> — puzzle scores and statistics you paste into the app.</li>
+        <li><strong>Krillion questions and answers</strong> — optional. If you add your Krillion answers, the question and answer text you confirm is shared with your group (see Section 3).</li>
         <li><strong>Group messages</strong> — text messages you send within a friend group's banter section.</li>
-        <li><strong>Photos</strong> — images you choose to attach to messages (optional; selected from your photo library).</li>
+        <li><strong>Photos</strong> — images you choose to attach to messages (optional; selected from your photo library or pasted from your clipboard).</li>
         <li><strong>Profile photo</strong> — an optional avatar image you select from your photo library; stored on your device and shared with your group members.</li>
-        <li><strong>Game suggestions</strong> — if you use the optional "Suggest a Game" feature, the game name, website, and note you enter (see Section 4).</li>
-        <li><strong>Device identifier</strong> — Apple's Identifier for Vendor (IDFV), used to distinguish your entries from other group members'. It is stored with your shared group entries in iCloud and is included if you submit a game suggestion.</li>
+        <li><strong>Game suggestions and reports</strong> — if you use the optional "Suggest a Game" feature or report a message, the information described in Sections 4 and 5.</li>
+        <li><strong>Plan and settings</strong> — your Pro status, the games you have chosen for the free plan, your active group, and your block list (see Section 6).</li>
+        <li><strong>Device identifier</strong> — Apple's Identifier for Vendor (IDFV), used to distinguish your entries from other group members'. It is stored with your shared group entries in iCloud and is included if you submit a game suggestion or a report.</li>
     </ul>
     <p>We do <strong>not</strong> collect your real name, email address, phone number, contacts, or location.</p>
 
@@ -86,17 +60,20 @@
     <ul>
         <li><strong>Game results and player settings</strong> are stored locally using SwiftData and backed up to your private iCloud database via CloudKit. Only you can access this data.</li>
         <li><strong>Shared group data</strong> (results visible to group members, messages, and photos) is stored in Apple's CloudKit shared database. This data is accessible only to members you have personally invited via an iCloud share link.</li>
+        <li><strong>Plan and block-list settings</strong> are kept on your device and in your iCloud key-value storage so they follow you if you reinstall or change devices.</li>
     </ul>
     <div class="highlight">
-        Aside from game suggestions you choose to submit (see Section 4), DailyRivals operates no servers of its own. Your data is stored within your iCloud account under Apple's infrastructure. Apple's privacy practices govern that storage — see <a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a>.
+        Aside from game suggestions and message reports you choose to submit (see Sections 4 and 5), DailyRivals operates no servers of its own. Your data is stored within your iCloud account under Apple's infrastructure. Apple's privacy practices govern that storage — see <a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a>.
     </div>
 
-    <h2>3. User-Generated Content &amp; Messaging</h2>
-    <p>DailyRivals includes a banter feature that lets group members send text messages and optionally attach photos.</p>
+    <h2>3. Screenshots, User-Generated Content &amp; Messaging</h2>
+    <p><strong>Krillion screenshots.</strong> You can choose or paste a screenshot of your Krillion game so the app can read the questions and your answers. The screenshot is read <strong>on your device</strong> using Apple's text-recognition technology. The image itself is <strong>not uploaded or shared</strong>; only the question and answer text that you review and confirm is saved and shared with your group.</p>
+    <p>DailyRivals also includes a banter feature that lets group members send text messages and optionally attach photos.</p>
     <ul>
         <li>Messages and photos are shared exclusively with members of your private group. They are <strong>never publicly visible</strong> and are not distributed or amplified beyond your invited group.</li>
         <li>Messages and attached photos are <strong>automatically deleted after 30 days</strong>. This happens on each user's device when the app is opened.</li>
-        <li>You are responsible for the content you send. Do not share content that is illegal, harmful, or violates others' privacy.</li>
+        <li>You are responsible for the content you send. Do not share content that is illegal, harmful, abusive, or violates others' privacy.</li>
+        <li>You can <strong>report</strong> any message from another member, and <strong>block</strong> any member, as described in Section 5.</li>
     </ul>
 
     <h2>4. Game Suggestions</h2>
@@ -107,36 +84,54 @@
         <li>If you never submit a suggestion, none of this data leaves your device for this purpose.</li>
     </ul>
 
-    <h2>5. Notifications</h2>
-    <p>With your permission, DailyRivals can send you notifications when another member of your group posts a result or sends a message. These notifications are generated on your device from data already synced through iCloud — enabling them does not send any additional personal data to us or any third party. You can turn notifications off at any time in the app's settings or in your iOS Settings.</p>
+    <h2>5. Reporting and Blocking</h2>
+    <p>Every message from another member can be reported, and any member can be blocked.</p>
+    <ul>
+        <li><strong>Blocking</strong> hides that member's banter messages and silences their message notifications. Your block list is stored on your device and in your iCloud key-value storage. Blocked members are not told. You can unblock a member at any time from the app's menu.</li>
+        <li><strong>Reporting</strong> hides the message for you and sends a report to our support inbox. The report contains the reason you chose, the reported member's display name, the group name, the message text (and a note if it included a photo), and your device identifier (IDFV). It is delivered through the same Google-hosted relay and email described in Section 4.</li>
+        <li>We review reports and use them only to decide whether to take action, such as contacting the group owner or users involved. We do not share reports further.</li>
+    </ul>
 
-    <h2>6. Data Sharing with Third Parties</h2>
-    <p>We do not sell or rent your data, and we do not share it with third parties for their own purposes. Sharing occurs only in two ways:</p>
+    <h2>6. Purchases (DailyRivals Pro)</h2>
+    <p>DailyRivals offers an optional paid plan, DailyRivals Pro, as a monthly or yearly subscription or a one-time lifetime purchase.</p>
+    <ul>
+        <li><strong>Payments are handled entirely by Apple</strong> through the App Store. We never see or store your payment details, Apple ID, or billing information.</li>
+        <li>The app checks with Apple whether you have an active purchase and remembers the result on your device so Pro features work offline. You can restore purchases from the upgrade screen.</li>
+        <li>People who tested DailyRivals during its beta may receive Pro without charge. This is recorded as a "founder" marker in your iCloud key-value storage; it contains no personal information.</li>
+        <li>Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel in iOS Settings → [Your Name] → Subscriptions.</li>
+    </ul>
+
+    <h2>7. Notifications</h2>
+    <p>With your permission, DailyRivals can send you notifications when another member of your group posts a result, adds Krillion answers, or sends a message, and a weekly reminder when the weekly winners are in. These notifications are generated on your device from data already synced through iCloud — enabling them does not send any additional personal data to us or any third party. You can turn notifications off at any time in the app's settings or in your iOS Settings.</p>
+
+    <h2>8. Data Sharing with Third Parties</h2>
+    <p>We do not sell or rent your data, and we do not share it with third parties for their own purposes. Sharing occurs only in these ways:</p>
     <ul>
         <li>Between members of groups you have personally created and invited people to join, via Apple's iCloud.</li>
-        <li>When you submit a game suggestion, which is relayed to us through Google's infrastructure (Apps Script and Gmail) as described in Section 4.</li>
+        <li>When you submit a game suggestion or a message report, which is relayed to us through Google's infrastructure (Apps Script and Gmail) as described in Sections 4 and 5.</li>
+        <li>Through Apple, for payments and your iCloud storage, as described in Sections 2 and 6.</li>
     </ul>
     <p>We use no advertising networks, analytics SDKs, or crash-reporting services that collect your data.</p>
 
-    <h2>7. Data Retention &amp; Deletion</h2>
+    <h2>9. Data Retention &amp; Deletion</h2>
     <ul>
         <li><strong>Messages and photos</strong> — automatically purged after 30 days.</li>
         <li><strong>Game results and settings</strong> — retained until you delete the app or remove them from iCloud. To delete all app data, delete DailyRivals from your device and remove its iCloud data via iOS Settings → [Your Name] → iCloud → Manage Account Storage.</li>
         <li><strong>Shared group data</strong> — if you are the group owner and delete the group, all associated results and messages are deleted for all members. If you leave a group you do not own, your copy is removed from your device.</li>
-        <li><strong>Game suggestions</strong> — suggestions you submit arrive as email in our support inbox and are retained there as ordinary correspondence; you may contact us to request deletion.</li>
+        <li><strong>Game suggestions and reports</strong> — these arrive as email in our support inbox and are retained there as ordinary correspondence; you may contact us to request deletion.</li>
     </ul>
 
-    <h2>8. Children's Privacy</h2>
+    <h2>10. Children's Privacy</h2>
     <p>DailyRivals is not directed at children under 13. We do not knowingly collect personal information from children under 13. Because the app includes messaging and user-generated content features, it is intended for users aged 13 and older. If you believe a child under 13 has used the app, please contact us so we can assist with data removal.</p>
 
-    <h2>9. iCloud &amp; Apple Services</h2>
+    <h2>11. iCloud &amp; Apple Services</h2>
     <p>Synchronization and sharing rely entirely on Apple's iCloud and CloudKit services. Your use of those services is governed by <a href="https://www.apple.com/legal/internet-services/icloud/" target="_blank">Apple's iCloud Terms and Conditions</a> and <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>.</p>
 
-    <h2>10. Changes to This Policy</h2>
+    <h2>12. Changes to This Policy</h2>
     <p>If we make material changes to this policy, we will update the effective date at the top of this page. Continued use of the app after changes are posted constitutes acceptance of the updated policy.</p>
 
-    <h2>11. Contact</h2>
-    <p>Questions or concerns about this privacy policy? Reach us at:</p>
+    <h2>13. Contact</h2>
+    <p>Questions, concerns, or requests about this privacy policy or about content in the app? Reach us at:</p>
     <p><a href="mailto:dailyrivals.support@gmail.com">dailyrivals.support@gmail.com</a></p>
 
 </div>
